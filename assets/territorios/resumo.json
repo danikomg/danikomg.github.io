@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-11-21",
+ "coletado_em": "2026-12-02",
  "total_consultas": 320,
  "sementes": [
   "marketing de conteúdo",
@@ -23,75 +23,75 @@
   "inteligência artificial para conteúdo",
   "redação publicitária"
  ],
- "sugestoes_brutas": 1352,
- "sugestoes_apos_unir_variantes": 1254,
+ "sugestoes_brutas": 1393,
+ "sugestoes_apos_unir_variantes": 1305,
  "descartados": {
-  "inglês": 120,
-  "fora do tema ou ruído": 139
+  "inglês": 122,
+  "fora do tema ou ruído": 135
  },
- "termos_finais": 995,
+ "termos_finais": 1048,
  "por_intencao": [
   [
    "Subtema ou variação",
-   264
+   285
   ],
   [
    "Materiais prontos",
-   192
+   222
   ],
   [
    "Canal e formato",
-   149
+   185
   ],
   [
    "Formação e cursos",
-   138
+   119
   ],
   [
    "Definição e conceito",
-   83
+   81
   ],
   [
    "Exemplos e referências",
-   45
+   46
   ],
   [
    "Como fazer",
-   45
-  ],
-  [
-   "Ferramentas e IA",
-   41
+   43
   ],
   [
    "Tendências e dados",
+   28
+  ],
+  [
+   "Ferramentas e IA",
    27
   ],
   [
    "Contratação e preço",
-   11
+   12
   ]
  ],
  "por_tema": [
   [
    "storytelling",
-   149
+   148
   ],
   [
    "copywriting",
-   122
+   128
   ],
   [
    "inbound marketing",
-   88
+   110
   ],
   [
    "newsletter",
-   78
+   106
   ],
   [
    "e-mail marketing",
-   71
+   89
   ],
   [
    "calendário editorial",
@@ -102,27 +102,27 @@
    60
   ],
   [
-   "marketing de conteúdo",
-   54
-  ],
-  [
-   "seo para blog",
+   "redação publicitária",
    50
   ],
   [
-   "redação publicitária",
-   47
+   "seo para blog",
+   49
   ],
   [
    "estratégia de conteúdo",
+   39
+  ],
+  [
+   "roteiro de vídeo",
    38
   ],
   [
    "conteúdo para linkedin",
-   36
+   37
   ],
   [
-   "roteiro de vídeo",
+   "marketing de conteúdo",
    36
   ],
   [
@@ -131,11 +131,7 @@
   ],
   [
    "reaproveitar conteúdo",
-   21
-  ],
-  [
-   "inteligência artificial para conteúdo",
-   18
+   31
   ],
   [
    "persona",
@@ -157,37 +153,37 @@
  "por_faixa": [
   [
    "cauda",
-   597
+   628
   ],
   [
    "adjacente",
-   298
+   315
   ],
   [
    "núcleo",
-   100
+   105
   ]
  ],
  "canais": [
   [
    "E-mail",
-   123
-  ],
-  [
-   "Blog",
-   46
-  ],
-  [
-   "Redes sociais (geral)",
-   39
+   166
   ],
   [
    "LinkedIn",
+   54
+  ],
+  [
+   "Blog",
+   45
+  ],
+  [
+   "Redes sociais (geral)",
    38
   ],
   [
    "Instagram",
-   22
+   17
   ],
   [
    "YouTube",
@@ -205,7 +201,7 @@
  "ferramentas_marcas": [
   [
    "HubSpot",
-   41
+   46
   ],
   [
    "Claude",
@@ -242,80 +238,72 @@
  ],
  "modificadores": [
   [
-   "curso",
-   87
-  ],
-  [
    "pdf",
-   66
+   82
   ],
   [
-   "exemplos",
-   47
+   "curso",
+   79
   ],
   [
    "livro",
-   42
-  ],
-  [
-   "hubspot",
-   41
+   55
   ],
   [
    "email",
-   38
+   54
   ],
   [
-   "gratuito",
-   34
+   "exemplos",
+   46
+  ],
+  [
+   "hubspot",
+   46
   ],
   [
    "digital",
-   33
+   32
+  ],
+  [
+   "gratuito",
+   31
+  ],
+  [
+   "dados",
+   31
+  ],
+  [
+   "aproveitar",
+   31
   ],
   [
    "mail",
-   26
-  ],
-  [
-   "fazer",
-   25
-  ],
-  [
-   "academy",
-   24
+   29
   ],
   [
    "social",
-   24
+   23
   ],
   [
    "significado",
    23
   ],
   [
-   "instagram",
-   22
-  ],
-  [
    "media",
-   22
-  ],
-  [
-   "content",
-   21
-  ],
-  [
-   "aproveitar",
    21
   ],
   [
    "skill",
+   21
+  ],
+  [
+   "outbound",
    20
   ],
   [
-   "dados",
-   20
+   "content",
+   19
   ],
   [
    "redes",
@@ -323,6 +311,10 @@
   ],
   [
    "claude",
+   18
+  ],
+  [
+   "academy",
    18
   ],
   [
@@ -334,11 +326,19 @@
    17
   ],
   [
+   "instagram",
+   17
+  ],
+  [
    "template",
    17
   ],
   [
-   "outbound",
+   "design",
+   17
+  ],
+  [
+   "madura",
    17
   ],
   [
@@ -346,27 +346,23 @@
    17
   ],
   [
-   "post",
+   "certification",
+   17
+  ],
+  [
+   "banana",
    16
   ],
   [
-   "data",
-   14
-  ],
-  [
-   "online",
-   14
-  ],
-  [
-   "zalando",
-   13
+   "fazer",
+   15
   ]
  ],
  "matriz_tema_intencao": {
   "marketing de conteúdo": {
-   "Subtema ou variação": 10,
-   "Formação e cursos": 30,
    "Exemplos e referências": 2,
+   "Formação e cursos": 16,
+   "Subtema ou variação": 6,
    "Materiais prontos": 8,
    "Ferramentas e IA": 1,
    "Definição e conceito": 1,
@@ -377,13 +373,14 @@
    "Formação e cursos": 6,
    "Subtema ou variação": 20,
    "Materiais prontos": 6,
+   "Exemplos e referências": 1,
    "Contratação e preço": 1
   },
   "calendário editorial": {
-   "Tendências e dados": 12,
+   "Tendências e dados": 11,
    "Canal e formato": 6,
-   "Materiais prontos": 35,
-   "Subtema ou variação": 9,
+   "Materiais prontos": 37,
+   "Subtema ou variação": 8,
    "Definição e conceito": 1,
    "Como fazer": 1,
    "Exemplos e referências": 1
@@ -395,56 +392,59 @@
   },
   "seo para blog": {
    "Canal e formato": 41,
-   "Materiais prontos": 3,
+   "Materiais prontos": 2,
    "Subtema ou variação": 5,
    "Ferramentas e IA": 1
   },
   "copywriting": {
-   "Definição e conceito": 15,
-   "Formação e cursos": 21,
-   "Ferramentas e IA": 21,
-   "Materiais prontos": 19,
+   "Definição e conceito": 14,
+   "Formação e cursos": 19,
+   "Ferramentas e IA": 22,
+   "Materiais prontos": 22,
    "Exemplos e referências": 6,
-   "Subtema ou variação": 39,
+   "Subtema ou variação": 44,
    "Canal e formato": 1
   },
   "storytelling": {
    "Definição e conceito": 28,
    "Tendências e dados": 14,
-   "Materiais prontos": 28,
-   "Exemplos e referências": 17,
-   "Subtema ou variação": 28,
+   "Materiais prontos": 37,
+   "Exemplos e referências": 16,
+   "Subtema ou variação": 29,
    "Formação e cursos": 21,
-   "Como fazer": 10,
+   "Como fazer": 1,
    "Contratação e preço": 1,
-   "Canal e formato": 1,
-   "Ferramentas e IA": 1
+   "Canal e formato": 1
   },
   "newsletter": {
-   "Canal e formato": 43,
-   "Definição e conceito": 17,
-   "Exemplos e referências": 3,
+   "Definição e conceito": 16,
+   "Canal e formato": 66,
    "Materiais prontos": 14,
-   "Contratação e preço": 1
+   "Exemplos e referências": 4,
+   "Ferramentas e IA": 2,
+   "Contratação e preço": 2,
+   "Tendências e dados": 1,
+   "Como fazer": 1
   },
   "e-mail marketing": {
-   "Materiais prontos": 31,
+   "Materiais prontos": 36,
    "Exemplos e referências": 4,
-   "Canal e formato": 16,
-   "Subtema ou variação": 12,
+   "Subtema ou variação": 15,
    "Como fazer": 5,
    "Formação e cursos": 1,
    "Definição e conceito": 1,
-   "Contratação e preço": 1
+   "Contratação e preço": 1,
+   "Canal e formato": 26
   },
   "inbound marketing": {
-   "Definição e conceito": 14,
-   "Subtema ou variação": 28,
+   "Definição e conceito": 15,
+   "Subtema ou variação": 38,
    "Exemplos e referências": 3,
-   "Formação e cursos": 35,
-   "Materiais prontos": 5,
-   "Tendências e dados": 1,
-   "Contratação e preço": 2
+   "Formação e cursos": 32,
+   "Materiais prontos": 17,
+   "Contratação e preço": 2,
+   "Tendências e dados": 2,
+   "Canal e formato": 1
   },
   "funil de conteúdo": {
    "Canal e formato": 12,
@@ -453,55 +453,49 @@
    "Exemplos e referências": 1
   },
   "jornada do cliente": {
-   "Subtema ou variação": 41,
+   "Subtema ou variação": 43,
    "Formação e cursos": 7,
-   "Materiais prontos": 5,
-   "Como fazer": 4,
+   "Materiais prontos": 7,
    "Definição e conceito": 2,
-   "Exemplos e referências": 1
+   "Como fazer": 1
   },
   "persona": {
-   "Subtema ou variação": 14,
-   "Definição e conceito": 1
+   "Subtema ou variação": 15
   },
   "conteúdo para linkedin": {
    "Contratação e preço": 3,
-   "Canal e formato": 17,
-   "Como fazer": 2,
+   "Canal e formato": 19,
    "Definição e conceito": 1,
    "Formação e cursos": 5,
    "Exemplos e referências": 1,
-   "Materiais prontos": 7
+   "Materiais prontos": 7,
+   "Como fazer": 1
   },
   "conteúdo b2b": {
    "Subtema ou variação": 4,
    "Materiais prontos": 1
   },
   "roteiro de vídeo": {
-   "Subtema ou variação": 12,
    "Exemplos e referências": 5,
-   "Formação e cursos": 5,
    "Canal e formato": 5,
+   "Subtema ou variação": 14,
+   "Formação e cursos": 5,
    "Materiais prontos": 7,
    "Como fazer": 1,
    "Ferramentas e IA": 1
   },
   "reaproveitar conteúdo": {
    "Subtema ou variação": 1,
-   "Como fazer": 20
+   "Como fazer": 30
   },
   "métricas de conteúdo": {
    "Subtema ou variação": 3
   },
-  "inteligência artificial para conteúdo": {
-   "Ferramentas e IA": 16,
-   "Materiais prontos": 2
-  },
   "redação publicitária": {
    "Formação e cursos": 7,
    "Materiais prontos": 21,
-   "Subtema ou variação": 16,
-   "Exemplos e referências": 1,
+   "Subtema ou variação": 18,
+   "Exemplos e referências": 2,
    "Definição e conceito": 1,
    "Como fazer": 1
   }
@@ -509,75 +503,75 @@
  "exemplos_por_intencao": {
   "Materiais prontos": [
    "redação publicitaria pdf",
+   "marketing de conteudo épico pdf",
    "marketing de conteudo b2b livro",
    "redação publicitária a prática na prática pdf",
-   "calendario editorial notion",
-   "calendario editorial trello",
-   "marketing de conteúdo pdf"
+   "estratégia de conteúdo pdf",
+   "calendário editorial social media gratuito"
   ],
   "Subtema ou variação": [
    "métricas de conteúdo",
    "métricas de marketing de conteudo",
    "funil de conteúdo marketing",
-   "inbound marketing em português",
    "marketing de conteúdo b2b",
-   "funil de conteúdo invisível"
+   "funil de conteúdo invisível",
+   "estratégia de conteúdo rejane toigo"
   ],
   "Formação e cursos": [
-   "redação publicitária curso",
+   "redação publicitaria curso",
    "marketing de conteúdo rock content curso",
-   "marketing de conteúdo curso gratuito",
    "redação publicitaria senac",
+   "marketing de conteúdo curso gratuito",
    "inbound marketing curso gratuito",
    "marketing de conteúdo rock university"
-  ],
-  "Ferramentas e IA": [
-   "inteligência artificial para criar conteudo",
-   "inteligencia artificial para criar conteudo instagram",
-   "inteligencia artificial para conteudo",
-   "inteligencia artificial para produção de conteudo",
-   "inteligência artificial conteudo",
-   "copywriting skill claude"
   ],
   "Canal e formato": [
    "estratégia de conteúdo para redes sociais",
    "funil de conteúdo redes sociais",
    "estratégia de conteúdo para instagram",
-   "criação de conteudo para linkedin",
+   "estratégia de conteúdo social media",
    "conteúdo para linkedin",
-   "estratégia de conteúdo social media"
-  ],
-  "Definição e conceito": [
-   "newsletter significado em português",
-   "tipos de conteúdo para linkedin",
-   "inbound marketing significado",
-   "copywriting o que é",
-   "storytelling o que é",
-   "newsletter o que é"
+   "criação de conteudo para linkedin"
   ],
   "Como fazer": [
-   "como criar conteudo para linkedin",
    "pauta de conteúdo redes sociais como fazer",
    "storytelling como fazer",
    "e mail marketing como fazer",
-   "jornada do cliente como fazer",
-   "email marketing locaweb como usar"
+   "email marketing locaweb como usar",
+   "como aproveitar banana madura",
+   "como aproveitar"
   ],
-  "Exemplos e referências": [
-   "marketing de conteúdo exemplos",
-   "storytelling marketing digital exemplos",
-   "ideias de conteudo para linkedin",
-   "roteiro de vídeo exemplo",
-   "e-mail marketing exemplos",
-   "storytelling exemplos de histórias"
+  "Definição e conceito": [
+   "tipos de conteúdo para linkedin",
+   "copywriting o que é",
+   "inbound marketing significado",
+   "storytelling o que é",
+   "newsletter o que é",
+   "storytelling significado"
   ],
   "Tendências e dados": [
    "calendario editorial social media 2026",
    "calendário editorial 2026",
    "storytelling com dados",
-   "calendario editorial 2025",
    "storytelling com dados exemplos",
-   "calendario editorial julho 2026"
+   "calendario editorial julho 2026",
+   "calendario editorial abril 2026"
+  ],
+  "Exemplos e referências": [
+   "marketing de conteúdo exemplos",
+   "ideias de conteudo para linkedin",
+   "storytelling marketing digital exemplos",
+   "roteiro de vídeo exemplo",
+   "e-mail marketing exemplos",
+   "inbound marketing exemplos"
+  ],
+  "Ferramentas e IA": [
+   "copywriting skill claude",
+   "claude ai copywriting",
+   "copywriting skill claude github",
+   "marketing de conteúdo em redes sociais com inteligência artificial",
+   "roteiro de vídeo ia",
+   "copywriting skill claude code"
   ],
   "Contratação e preço": [
    "conteúdo para linkedin empresas",
@@ -591,7 +585,7 @@
  "exemplos_por_tema": {
   "redação publicitária": [
    "redação publicitaria pdf",
-   "redação publicitária curso",
+   "redação publicitaria curso",
    "redação publicitária a prática na prática pdf",
    "redação publicitaria senac",
    "redação publicitária curso gratuito"
@@ -601,6 +595,13 @@
    "métricas de marketing de conteudo",
    "metrica de conta"
   ],
+  "marketing de conteúdo": [
+   "marketing de conteudo épico pdf",
+   "marketing de conteúdo rock content curso",
+   "marketing de conteúdo curso gratuito",
+   "marketing de conteúdo pdf",
+   "marketing de conteúdo rock university"
+  ],
   "conteúdo b2b": [
    "marketing de conteudo b2b livro",
    "marketing de conteúdo b2b",
@@ -608,68 +609,47 @@
    "marketing b2b livros",
    "conteudo b2c"
   ],
-  "inteligência artificial para conteúdo": [
-   "inteligência artificial para criar conteudo",
-   "inteligencia artificial para criar conteudo instagram",
-   "inteligencia artificial para conteudo",
-   "inteligencia artificial para produção de conteudo",
-   "inteligência artificial conteudo"
-  ],
-  "marketing de conteúdo": [
-   "marketing de conteúdo rock content curso",
-   "marketing de conteúdo curso gratuito",
-   "marketing de conteúdo pdf",
-   "marketing de conteudo épico pdf",
-   "marketing de conteúdo rock university"
-  ],
   "estratégia de conteúdo": [
    "estratégia de conteúdo para redes sociais",
+   "estratégia de conteúdo pdf",
    "estratégia de conteúdo para instagram",
    "estratégia de conteúdo social media",
-   "estratégia de conteúdo rejane toigo",
-   "estratégia de conteúdo pdf"
+   "estratégia de conteúdo rejane toigo"
   ],
   "funil de conteúdo": [
    "funil de conteúdo redes sociais",
    "funil de conteúdo marketing",
    "funil de conteúdo invisível",
    "funil de criação de conteudo",
-   "etapas do funil de conteúdo"
+   "funil de conteúdo instagram"
   ],
   "calendário editorial": [
-   "calendario editorial notion",
+   "calendário editorial social media gratuito",
    "calendario editorial trello",
    "calendario editorial excel",
-   "calendário editorial social media gratuito",
-   "calendário editorial redes sociais download"
+   "calendario editorial social media 2026",
+   "calendario editorial social media gratis"
   ],
   "inbound marketing": [
    "inbound marketing curso gratuito",
    "inbound marketing curso grátis",
-   "inbound marketing em português",
+   "inbound marketing pdf",
    "inbound marketing significado",
-   "inbound marketing hubspot academy"
+   "inbound marketing hubspot"
   ],
-  "newsletter": [
-   "newsletter significado em português",
-   "newsletter o que é",
-   "newsletter zalando kod",
-   "newsletter site",
-   "newsletter significado"
+  "conteúdo para linkedin": [
+   "conteúdo para linkedin",
+   "criação de conteudo para linkedin",
+   "conteudo para postar no linkedin",
+   "tipos de conteúdo para linkedin",
+   "criar conteúdo para linkedin"
   ],
   "jornada do cliente": [
-   "jornada do cliente pdf",
    "jornada do cliente em inglês",
+   "jornada do cliente pdf",
    "jornada do cliente e funil de vendas",
    "jornada do cliente e experiência do cliente",
    "jornada do cliente marketing"
-  ],
-  "conteúdo para linkedin": [
-   "criação de conteudo para linkedin",
-   "conteúdo para linkedin",
-   "conteudo para postar no linkedin",
-   "como criar conteudo para linkedin",
-   "tipos de conteúdo para linkedin"
   ],
   "pauta de conteúdo": [
    "pauta de conteúdo redes sociais como fazer",
@@ -678,31 +658,38 @@
    "pauta de conteúdos",
    "pauta de redes sociais"
   ],
+  "seo para blog": [
+   "blog post seo",
+   "seo blogging",
+   "seo blog post",
+   "seo blogs",
+   "seo blog"
+  ],
   "roteiro de vídeo": [
    "roteiro de vídeo pronto",
    "roteiro de vídeo pdf",
    "roteiro de vídeo para youtube pronto",
-   "roteiro de vídeo aula",
-   "roteiro de vídeo institucional pdf"
+   "roteiro de video de apresentação",
+   "roteiro de vídeo aula"
   ],
   "copywriting": [
+   "copywriting o que é",
+   "copywriting skill claude",
    "copywriting simbolo",
    "copywriting skillshare",
-   "copywriting skill claude",
-   "copywriting curso gratuito",
-   "copywriting o que é"
+   "copywriting curso"
   ],
-  "seo para blog": [
-   "blog post seo",
-   "seo blogging",
-   "seo blog google",
-   "seo blog post",
-   "seo blogs"
+  "newsletter": [
+   "newsletter the news",
+   "newsletter o que é",
+   "newsletter linkedin exemplos",
+   "newsletter site",
+   "newsletter significado em portugues"
   ],
   "storytelling": [
-   "storytelling marketing digital exemplos",
    "storytelling com dados livro",
    "storytelling com dados pdf github",
+   "storytelling marketing digital exemplos",
    "storytelling o que é",
    "storytelling com dados"
   ],
@@ -710,50 +697,50 @@
    "e-mail marketing gratuito",
    "e-mail marketing exemplos",
    "e-mail marketing modelos",
-   "e-mail marketing tamanho",
-   "como fazer e mail marketing gratuito"
+   "como fazer e mail marketing gratuito",
+   "email marketing locaweb login"
   ],
   "reaproveitar conteúdo": [
    "aproveitar com",
-   "aproveitar como se escreve",
    "como aproveitar banana madura",
    "como aproveitar",
-   "como aproveitar sobras de arroz"
+   "como aproveitar sobras de arroz",
+   "como aproveitar bananas muito madura"
   ],
   "persona": [
    "personare",
    "personal",
    "personal trainer",
-   "personagens do folclore",
-   "personagens gta 6"
+   "personalidade",
+   "personagens toy story"
   ]
  },
  "nucleo_top25": [
   "redação publicitaria pdf",
   "métricas de conteúdo",
+  "marketing de conteudo épico pdf",
+  "redação publicitaria curso",
   "marketing de conteudo b2b livro",
   "métricas de marketing de conteudo",
-  "redação publicitária curso",
-  "inteligência artificial para criar conteudo",
   "marketing de conteúdo rock content curso",
-  "estratégia de conteúdo para redes sociais",
-  "inteligencia artificial para criar conteudo instagram",
-  "inteligencia artificial para conteudo",
-  "marketing de conteúdo curso gratuito",
   "redação publicitária a prática na prática pdf",
-  "funil de conteúdo redes sociais",
-  "inteligencia artificial para produção de conteudo",
-  "funil de conteúdo marketing",
+  "estratégia de conteúdo para redes sociais",
   "redação publicitaria senac",
-  "calendario editorial notion",
+  "estratégia de conteúdo pdf",
+  "marketing de conteúdo curso gratuito",
+  "funil de conteúdo redes sociais",
+  "calendário editorial social media gratuito",
+  "funil de conteúdo marketing",
+  "marketing de conteúdo pdf",
   "inbound marketing curso gratuito",
   "calendario editorial trello",
-  "marketing de conteúdo pdf",
-  "newsletter significado em português",
-  "calendario editorial excel",
-  "marketing de conteudo épico pdf",
   "marketing de conteúdo rock university",
-  "jornada do cliente pdf"
+  "calendario editorial excel",
+  "marketing de conteúdo b2b",
+  "estratégia de conteúdo para instagram",
+  "estratégia de conteúdo social media",
+  "conteúdo para linkedin",
+  "funil de conteúdo invisível"
  ],
  "pontes": []
 }
